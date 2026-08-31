@@ -1,0 +1,122 @@
+aig 181 14 0 7 167
+354
+273
+187
+127
+121
+356
+362
+	")(&	&'7<B
+MH4I:H	
+N:+[.6$<f
+z	xxoáâÖ PINôõá>0>ü0´∂∂û¢≥±=97
+√¡.#75	—9>)⁄”›Bë–◊úÌSQÜÅööîííg!a_§$Ü	§i5bb∂∂æWR¬õ∑ª’i0 pi00
+i1 pi01
+i2 pi02
+i3 pi03
+i4 pi04
+i5 pi05
+i6 pi06
+i7 pi07
+i8 pi08
+i9 pi09
+i10 pi10
+i11 pi11
+i12 pi12
+i13 pi13
+o0 po0
+o1 po1
+o2 po2
+o3 po3
+o4 po4
+o5 po5
+o6 po6
+c
+This file was written by ABC on Sat May  9 22:58:16 2026
+For information about AIGER format, refer to http://fmv.jku.at/aiger
+
+c
+comment: 0509: run_repeat for 24 hrs
+timestamp: 05-11T16:26:05+00:00
+source: ../abc/0509_increment/ex268_20260509_225816.aig
+origin_file: ex268_20260509_225816.aig
+origin_dir: 0509_increment
+origin: 0509_increment/ex268_20260509_225816.aig
+
+c
+opt_tried: ala
+
+c
+opt_tried: ala,lala
+
+c
+opt_tried: ala,fixed_delay,lala
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,lala
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,fixed_delay3,lala
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,lala
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,lala
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,lala,r2rsdc2lbx4
+
+c
+opt_tried: ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,l22a,lala,r2rsdc2lbx4
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,l22a,lala,r2rsdc2lbx4
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,l22a,lala,r2rsdc2lbx4
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,l22a,lala,r2rsdc2lbx4
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rsdc2lbx4
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rsdc2lbx4,src_rws_loop
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rsdc2lbx4,recadd3_then_r2rs,src_rws_loop
+
+c
+opt_tried: aa,ala,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,src_rws_loop
+
+c
+opt_tried: aa,ala,choice_if4,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,src_rws_loop
+
+c
+opt_tried: aa,ala,choice_if4,choice_if6,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,src_rws_loop
+
+c
+opt_tried: aa,ala,choice_if4,choice_if6,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,c2rs_x4,choice_if4,choice_if6,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,area_share_dc2_loop,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,area_choice_recover,area_share_dc2_loop,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,area_choice_recover,area_rs_x4,area_share_dc2_loop,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,area_choice_recover,area_plain_dc2_x8,area_rs_x4,area_share_dc2_loop,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
+
+c
+opt_tried: aa,ala,area_choice_recover,area_plain_dc2_x8,area_rs_x4,area_rw_rf_x6,area_share_dc2_loop,c2rs_x4,choice_if4,choice_if6,drwsat2_loop,fixed_delay,fixed_delay2,fixed_delay3,fixed_delay4,fixed_delay5,fixed_delay6,fixed_delay7,fixed_delay8,l22a,lala,r2rs_c2rs_mix,r2rsdc2lbx4,recadd3_then_r2rs,share_then_delay,src_rws_loop
